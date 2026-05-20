@@ -1,0 +1,13 @@
+{
+  "id": "edgeless.plugin.example",
+  "name": "Example Plug-in",
+  "version": "0.1.0",
+  "description": "Hello-world panel demonstrating the Edgeless OTel Command plug-in API.",
+  "author": "edgeless-dev",
+  "homepage": "https://github.com/edgeless-dev/edgeless-plugin-example",
+  "license": "MIT",
+  "minAppVersion": "1.2.0",
+  "contributes": {
+    "panels": [{ "id": "example", "label": "Example: Hello swarm" }]
+  }
+}
