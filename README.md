@@ -66,7 +66,7 @@ the app loads your working copy:
 
 ```sh
 cd ~/Library/Application\ Support/edgeless-otel-command/plugins/
-git clone https://github.com/edgeless-dev/edgeless-plugin-example edgeless.plugin.example
+git clone https://github.com/thedavidmurray/edgeless-plugin-example edgeless.plugin.example
 ```
 
 After editing any file:
@@ -156,7 +156,7 @@ The `ctx` object passed to `render` has the same shape every call:
 1. Push your plug-in to a public GitHub repository.
 
 2. Open a PR against the official registry:
-   [`edgeless-otel-plugins/registry`](https://github.com/edgeless-otel-plugins/registry)
+   [`thedavidmurray/edgeless-otel-plugins-registry`](https://github.com/thedavidmurray/edgeless-otel-plugins-registry)
 
    Your PR should add a single entry to `registry.json`:
 
@@ -168,7 +168,7 @@ The `ctx` object passed to `render` has the same shape every call:
    }
    ```
 
-3. A maintainer will review your plug-in for the [Plug-in Guidelines](https://github.com/edgeless-otel-plugins/registry/blob/main/GUIDELINES.md)
+3. A maintainer will review your plug-in for the [Plug-in Guidelines](https://github.com/thedavidmurray/edgeless-otel-plugins-registry/blob/main/GUIDELINES.md)
    and merge when it passes.
 
 4. Once merged, the plug-in appears in the Edgeless OTel Command built-in
